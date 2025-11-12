@@ -1,0 +1,152 @@
+body {
+  direction: rtl;
+  font-family: "Vazir", Tahoma, sans-serif;
+  background-color: #f0f4f8;
+  scroll-behavior: smooth;
+  margin: 0;
+  width: 100%;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  backdrop-filter: blur(12px); /* محو کردن پشت نوبار */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.4s ease;
+}
+
+body {
+  padding-top: 70px; /* اندازه‌اش بستگی به ارتفاع نوبار داره */
+}
+
+/* وقتی ماوس روی نوبار بره، رنگش کمی روشن‌تر میشه */
+
+.navbar-brand {
+  font-weight: bold;
+}
+.section-title {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #34495e;
+}
+.card {
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+.card img {
+  max-height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.btn-custom {
+  background-color: #50e3c2;
+  color: #fff;
+  border: none;
+}
+.btn-custom:hover {
+  background-color: #4a90e2;
+}
+.footer {
+  text-align: center;
+  margin-top: 60px;
+  padding: 30px;
+  background-color: #34495e;
+  color: white;
+  width: 100%;
+}
+.modal-header {
+  background: linear-gradient(90deg, #50e3c2, #4a90e2);
+  color: white;
+}
+
+html,
+body {
+  overflow-x: hidden; /* جلوگیری از اسکرول افقی */
+}
+
+.container,
+.row {
+  margin-right: 0;
+  margin-left: 0;
+  padding-right: 0;
+  padding-left: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ✨ فوتر گرادینتی متحرک و واکنش‌گرا ✨ */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  background: linear-gradient(270deg, #4a90e2, #50e3c2, #ff66b2);
+  background-size: 600% 600%;
+  animation: gradientShift 12s ease infinite;
+  box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.2);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  transition: all 0.4s ease;
+}
+
+.navbar {
+  background: linear-gradient(270deg, #4a90e2, #50e3c2, #ff66b2);
+  background-size: 600% 600%;
+  animation: gradientShift 12s ease infinite;
+  box-shadow: 0 -5px 25px rgba(0, 0, 0, 0.2);
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  transition: all 0.4s ease;
+}
+
+section#overview div.card {
+  border-radius: 0px;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+footer:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 -8px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* ✨ انیمیشن تغییر رنگ */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  25% {
+    background-position: 25% 100%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 📱 رسپانسیو برای موبایل */
+@media (max-width: 768px) {
+  footer {
+    font-size: 16px;
+  }
+  span {
+    height: 130px;
+  }
+}

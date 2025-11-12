@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تحقیق علوم: فسیل‌ها و انواع آن‌ها</title>
+    <!-- لینک Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- فونت فارسی -->
+    <link
+      href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="d-flex row justify-content-center">
+    <!-- هدر سایت -->
+    <nav id="header" class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fs-4" href="#">تحقیق علوم</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="منو"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNav"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" href="#overview">معرفی فسیل</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#types">انواع فسیل</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#footer">بیشتر بدانید</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- معرفی کلی فسیل -->
+    <section id="overview" class="container mt-5 col-sm-10 col-lg-8">
+      <div class="card p-4 shadow-lg bg-white">
+        <h2 class="text-center text-primary">فسیل‌ها چیستند؟</h2>
+        <p class="fs-6 mt-3">
+          فسیل‌ها بقایای گیاهان و جانوران باستانی هستند که درون سنگ‌ها یا رسوبات
+          زمین باقی مانده‌اند. این آثار می‌توانند استخوان، برگ، دانه، ردپا یا
+          حتی اثری از پوست یا بدن موجودات باشند.  
+          فسیل‌ها معمولاً زمانی تشکیل می‌شوند که موجود پس از مرگ در زیر خاک یا
+          گل مدفون شده و با گذر زمان مواد معدنی درون بدن آن نفوذ کرده و آن را به
+          سنگ تبدیل می‌کنند.  
+          دانشمندان با مطالعه‌ی فسیل‌ها می‌توانند تاریخ زمین، شرایط گذشته‌ی
+          محیط‌زیست و تکامل موجودات زنده را بشناسند.
+        </p>
+      </div>
+    </section>
+
+    <!-- انواع فسیل‌ها -->
+    <section id="types" clas s="container mt-5 row row-cols-sm-1 row-cols-md-3 g-4 align-items-stretch">
+      <h2 class="section-title">انواع فسیل‌ها</h2>
+      <div class="row g-4 justify-content-center">
+        <!-- فسیل قالبی -->
+        <div class="col-md-4 col-sm-8 text-center">
+          <div
+            class="card lens-card mb-4 shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#convexModal"
+          >
+            <img
+              src="images/slider/فسیل قالبی.png"
+              alt="فسیل قالبی"
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">فسیل قالبی</h5>
+              <p class="card-text text-center">
+                اثر یا قالب بدن موجودی است که در سنگ باقی مانده است.
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- فسیل اثر -->
+        <div class="col-md-4 col-sm-8 text-center">
+          <div
+            class="card lens-card shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#concaveModal"
+          >
+            <img
+              src="images/slider/فسیل اثر.png"
+              alt="فسیل اثر"
+              class="card-img-top w-100"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">فسیل اثر</h5>
+              <p class="card-text text-center">
+                شامل ردپا، لانه یا مسیر حرکت موجودات باستانی است.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mt-5 col-sm-8 text-center">
+          <div
+            class="card lens-card mb-4 shadow-lg bg-white"
+            data-bs-toggle="modal"
+            data-bs-target="#combinationModal"
+          >
+            <img
+              src="images/slider/فسیل کهربایی.png"
+              alt="فسیل کهربایی"
+              class="card-img-top"
+            />
+            <div class="card-body">
+              <h5 class="card-title text-center">فسیل کهربایی</h5>
+              <p class="card-text text-center">
+                زمانی شکل می‌گیرد که حشرات در صمغ درخت گیر کرده و خشک می‌شوند.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal فسیل قالبی -->
+    <div
+      class="modal fade"
+      id="convexModal"
+      tabindex="-1"
+      aria-labelledby="convexModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="convexModalLabel">فسیل قالبی</h5>
+            <p>
+              وقتی موجودی در گل یا رسوب دفن می‌شود و بدنش از بین می‌رود، جای خالی
+              آن در سنگ باقی می‌ماند.  
+              این جای خالی قالبی از بدن موجود را نشان می‌دهد و به ما کمک می‌کند
+              شکل ظاهری آن را بشناسیم.
+            </p>
+            <ul>
+              <li>نمونه: قالب صدف‌ها یا برگ‌ها در سنگ</li>
+              <li>در رسوبات نرم شکل می‌گیرد</li>
+              <li>یکی از رایج‌ترین انواع فسیل‌ها</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal فسیل اثر -->
+    <div
+      class="modal fade"
+      id="concaveModal"
+      tabindex="-1"
+      aria-labelledby="concaveModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="concaveModalLabel">فسیل اثر</h5>
+            <p>
+              این نوع فسیل اثرهایی از فعالیت موجودات است، مثل ردپا یا لانه.  
+              فسیل‌های اثری به دانشمندان کمک می‌کنند بفهمند موجودات باستانی چگونه
+              حرکت یا زندگی می‌کردند.
+            </p>
+            <ul>
+              <li>ردپای دایناسورها</li>
+              <li>اثر خزیدن یا لانه‌سازی در خاک</li>
+              <li>اثر حرکت در ماسه‌های فسیل‌شده</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal فسیل کهربایی -->
+    <div
+      class="modal fade"
+      id="combinationModal"
+      tabindex="-1"
+      aria-labelledby="combinationModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg col-md-8">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="بستن"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <h5 class="modal-title" id="combinationModalLabel">فسیل کهربایی</h5>
+            <p>
+              این فسیل زمانی به وجود می‌آید که حشرات یا گیاهان کوچک در صمغ درختان
+              گیر می‌افتند و با گذر زمان کهربا می‌سازند.  
+              کهربا موجود را به‌طور کامل حفظ می‌کند و جزئیات بدن آن حتی پس از
+              میلیون‌ها سال باقی می‌ماند.
+            </p>
+            <ul>
+              <li>در صمغ درختان قدیمی تشکیل می‌شود</li>
+              <li>اطلاعاتی از حشرات باستانی می‌دهد</li>
+              <li>کمیاب و بسیار زیبا</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-custom"
+              data-bs-dismiss="modal"
+            >
+              بستن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- بیشتر بدانید -->
+    <div class="container row row-lg-6 justify-content-center">
+      <div class="accordion col-lg-6" id="accordionPanelsStayOpenExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingOne">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseOne"
+              aria-expanded="true"
+              aria-controls="panelsStayOpen-collapseOne"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseOne"
+            class="accordion-collapse collapse show"
+            aria-labelledby="panelsStayOpen-headingOne"
+          >
+            <div class="accordion-body">
+<b>✳️ حالا بیایید کمی بیشتر درباره فسیل‌ها صحبت کنیم:</b>
+<br>
+فسیل‌ها نه‌تنها شکل ظاهری موجودات گذشته را نشان می‌دهند بلکه اطلاعاتی از محیط زیست آن دوران نیز می‌دهند.  
+برای مثال، فسیل ماهی‌ها نشان می‌دهد در منطقه‌ای که امروز بیابان است، زمانی دریا وجود داشته است.
+<br>
+<b>🦴 تشکیل فسیل:</b>
+<br>
+۱. مرگ موجود زنده  
+۲. دفن شدن سریع زیر گل یا ماسه  
+۳. نفوذ مواد معدنی به بدن  
+۴. تبدیل به سنگ طی میلیون‌ها سال  
+<br>
+<b>🌍 کاربردها:</b>
+<ul>
+  <li>شناخت تاریخ زمین</li>
+  <li>بررسی تغییرات آب‌وهوا</li>
+  <li>مطالعه‌ی تکامل جانداران</li>
+</ul>
+            </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseTwo"
+              aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseTwo"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseTwo"
+            class="accordion-collapse collapse"
+            aria-labelledby="panelsStayOpen-headingTwo"
+          >
+            <div class="accordion-body">
+<b>فسیل‌های نادر:</b>
+<br>
+بعضی فسیل‌ها مانند فسیل پر یا پوست دایناسور، بسیار کمیاب‌اند.  
+چنین فسیل‌هایی به دانشمندان اجازه می‌دهند جزئیات ظاهری و حتی رنگ بدن موجودات را بازسازی کنند.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="panelsStayOpen-headingThree">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#panelsStayOpen-collapseThree"
+              aria-expanded="false"
+              aria-controls="panelsStayOpen-collapseThree"
+            ></button>
+          </h2>
+          <div
+            id="panelsStayOpen-collapseThree"
+            class="accordion-collapse collapse"
+            aria-labelledby="panelsStayOpen-headingThree"
+          >
+            <div class="accordion-body">
+<b>فسیل‌ها و دایناسورها:</b>
+<br>
+بخش بزرگی از دانش ما درباره دایناسورها از طریق فسیل‌ها به‌دست آمده است.  
+ردپاها، استخوان‌ها و حتی تخم فسیل‌شده‌ی آن‌ها کمک کرده‌اند تا شکل، اندازه و رفتارشان شناخته شود.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- لینک Bootstrap JS -->
+<footer id="footer" class="footer">
+  ساخته‌شده با 💚 توسط محمد طیب جبرئیلی
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
